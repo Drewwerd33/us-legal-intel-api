@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.drewwerd33/us-legal-intel",
+  "description": "Live US DOJ enforcement, CFPB complaints, CPSC recalls, Federal Register rules & openFDA actions.",
+  "repository": {
+    "url": "https://github.com/Drewwerd33/us-legal-intel-api",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://us-legal-intel-api.usb2bintel.workers.dev/mcp"
+    }
+  ]
+}

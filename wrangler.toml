@@ -1,0 +1,8 @@
+name = "us-legal-intel-api"
+main = "src/index.ts"
+compatibility_date = "2025-12-01"
+
+[vars]
+USER_AGENT = "USLegalIntelAPI/1.0 (contact@usb2bintel.dev)"
+AUTH_ENABLED = "false"
+RATE_LIMIT_RPM = "60"
